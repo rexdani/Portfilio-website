@@ -1,0 +1,237 @@
+/* ===== Reset & Base Styles ===== */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #0f0f0f;
+  color: #f0f0f0;
+  line-height: 1.6;
+}
+
+a {
+  color: #00d4ff;
+  transition: 0.3s;
+  text-decoration: none;
+}
+a:hover {
+  color: #ffffff;
+}
+
+/* ===== Header ===== */
+.header {
+  background: linear-gradient(90deg, #0d0d0d 0%, #1a1a1a 100%);
+  padding: 15px 0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+}
+.navmenu ul li a {
+  color: #ffffff;
+  font-weight: 500;
+}
+.navmenu ul li a:hover,
+.navmenu ul li a.active {
+  color: #00d4ff;
+}
+
+/* ===== Hero Section ===== */
+.hero {
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  padding: 100px 20px;
+  min-height: 100vh;
+  text-align: center;
+  color: #ffffff;
+}
+.hero img {
+  max-width: 180px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  border: 3px solid #00d4ff;
+}
+.hero h2 {
+  font-size: 2.8rem;
+  font-weight: 700;
+}
+.hero p span {
+  font-size: 1.3rem;
+  color: #00d4ff;
+}
+
+/* ===== Section Titles ===== */
+.section-title h2 {
+  font-size: 2.5rem;
+  color: #ffffff;
+  text-align: center;
+  margin-bottom: 20px;
+  position: relative;
+}
+.section-title h2::after {
+  content: "";
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(to right, #00d4ff, #00ffaa);
+  display: block;
+  margin: 10px auto 0;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #00d4ff;
+}
+
+/* ===== About Section ===== */
+.about.section {
+  background: radial-gradient(circle at top left, #0f0f0f 0%, #111 60%, #0a0a0a 100%);
+  padding: 60px 0;
+  border-top: 2px solid #00f0ff20;
+  border-bottom: 2px solid #00f0ff20;
+  box-shadow: inset 0 0 40px rgba(0, 212, 255, 0.1);
+}
+.about-me h4 {
+  font-size: 28px;
+  color: #ffffff;
+  margin-bottom: 15px;
+  border-left: 5px solid #00f0ff;
+  padding-left: 10px;
+}
+.about-me p {
+  color: #cccccc;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+.about-info span {
+  color: #00f0ff;
+  font-weight: 600;
+}
+.about .img-fluid {
+  border: 3px solid #00f0ff80;
+  border-radius: 12px;
+  box-shadow: 0 0 15px #00f0ff80;
+  animation: glowBorder 2.5s ease-in-out infinite;
+}
+@keyframes glowBorder {
+  0% {
+    box-shadow: 0 0 5px #00f0ff66, 0 0 10px #00f0ff66;
+  }
+  50% {
+    box-shadow: 0 0 10px #00f0ffaa, 0 0 20px #00f0ffaa;
+  }
+  100% {
+    box-shadow: 0 0 5px #00f0ff66, 0 0 10px #00f0ff66;
+  }
+}
+
+/* ===== Skills Section ===== */
+.skills-content h5 {
+  color: #00d4ff;
+  margin-bottom: 20px;
+}
+.progress {
+  background: #2a2a2a;
+  border-radius: 20px;
+  margin-bottom: 15px;
+  overflow: hidden;
+}
+.progress-bar-wrap {
+  background: #1f1f1f;
+}
+.progress-bar {
+  height: 20px;
+  background: linear-gradient(to right, #00d4ff, #008cba);
+}
+
+/* ===== Resume Section ===== */
+.resume.section {
+  background: #111111;
+  padding: 60px 0;
+}
+.resume-title {
+  color: #00d4ff;
+  font-size: 1.8rem;
+  margin-top: 20px;
+}
+.resume-item h4 {
+  color: #ffffff;
+}
+.resume-item h5 {
+  color: #00d4ff;
+}
+.resume-item p, .resume-item ul li {
+  color: #cccccc;
+}
+
+/* ===== Contact Section ===== */
+.contact.section {
+  background: #0a0a0a;
+  padding: 60px 0;
+}
+.contact .info-item i {
+  color: #00d4ff;
+  font-size: 1.8rem;
+}
+.contact .info-item h3 {
+  color: #00d4ff;
+}
+.contact form input,
+.contact form textarea {
+  background-color: #1a1a1a;
+  border: 1px solid #444;
+  color: #fff;
+}
+.contact form input:focus,
+.contact form textarea:focus {
+  border-color: #00d4ff;
+  box-shadow: none;
+}
+.php-email-form button[type="submit"] {
+  background: #00d4ff;
+  border: none;
+  padding: 10px 25px;
+  color: #000;
+  font-weight: bold;
+  border-radius: 25px;
+}
+.php-email-form button[type="submit"]:hover {
+  background: #00a3cc;
+  color: #fff;
+}
+
+/* ===== Footer ===== */
+.footer {
+  background: #101010;
+  color: #999;
+  padding: 20px 0;
+  text-align: center;
+}
+.footer .social-links a {
+  font-size: 18px;
+  margin: 0 10px;
+  color: #ccc;
+}
+.footer .social-links a:hover {
+  color: #00d4ff;
+}
+.footer .credits a {
+  color: #00d4ff;
+}
+
+/* ===== Scroll to Top ===== */
+#scroll-top {
+  background: #00d4ff;
+  color: #000;
+  width: 40px;
+  height: 40px;
+  font-size: 20px;
+  border-radius: 50%;
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+#scroll-top:hover {
+  background: #008cba;
+  color: #fff;
+}
+
+/* ===== Preloader ===== */
+#preloader {
+  background: #0f0f0f;
+}

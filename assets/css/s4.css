@@ -1,0 +1,362 @@
+/* Reset & Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #0f0f0f;
+  color: #fff;
+  line-height: 1.6;
+}
+
+/* Header */
+.header {
+  background: linear-gradient(90deg,rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+  padding: 0px 0;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+
+.navmenu ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.navmenu a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navmenu a:hover,
+.navmenu a.active {
+  color: #00f0ff;
+  border-bottom: 2px solid #00f0ff;
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  background: linear-gradient(180deg, #000000 30%, #0f0f0f 70%);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+.hero img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 100;
+  z-index: 0;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.8), rgba(0,0,0,1));
+  z-index: 1;
+}
+
+.hero .container {
+  z-index: 2;
+  padding: 20px;
+}
+
+.hero h2 {
+  font-size: 3.5rem;
+  font-weight: 800;
+  background: linear-gradient(to right, #00f0ff, #23a447);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: glowText 5s ease-in-out infinite alternate;
+  margin-bottom: 10px;
+}
+
+.hero p span {
+  font-size: 1.5rem;
+  color: #ccc;
+}
+
+/* Glow Animation */
+@keyframes glowText {
+  from {
+    text-shadow: 0 0 10px #0a6167, 0 0 20px #000000;
+  }
+  to {
+    text-shadow: 0 0 20px #0a6167, 0 0 40px #d70000;
+  }
+}
+
+/* Section General */
+section {
+  padding: 100px 0;
+  background-color: #0f0f0f;
+  z-index: 2;
+  position: relative;
+}
+
+/* About Section */
+#about {
+  padding-top: 150px;
+  background: #0f0f0f;
+}
+
+.about-info p {
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+.about-me h4 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.about-me p {
+  margin-bottom: 15px;
+  color: #ccc;
+}
+
+
+/* Skills */
+.skills-content h5 {
+  margin-top: 30px;
+  margin-bottom: 20px;
+  color: #00f0ff;
+}
+
+.progress {
+  height: 36px;
+  display: block;
+  background: none;
+  border-radius: 0;
+  margin-top: 15px;
+}
+
+.progress-bar-wrap {
+  background: color-mix(in srgb, var(--default-color), transparent 90%);
+  height: 10px;
+}
+
+.progress-bar {
+   width: 1px;
+  height: 10px;
+  transition: 0.9s;
+  background-color: var(--accent-color);
+}
+
+.skill {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+}
+
+/* Resume Section */
+.resume-title {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #00f0ff;
+}
+
+.resume-item h4 {
+  font-size: 1.2rem;
+  color: #ff00ff;
+}
+
+.resume-item h5 {
+  color: #ccc;
+}
+
+.resume-item ul {
+  padding-left: 20px;
+  list-style: disc;
+  color: #aaa;
+}
+
+/* Contact Section */
+.contact .info-item i {
+  font-size: 24px;
+  color: #00f0ff;
+  margin-right: 10px;
+}
+
+.contact h3 {
+  color: #ff00ff;
+}
+
+.contact input,
+.contact textarea {
+  background: #111;
+  border: 1px solid #333;
+  color: #fff;
+  padding: 10px;
+}
+
+.contact button {
+  background: linear-gradient(to right, #00f0ff, #ff00ff);
+  color: #000;
+  padding: 12px 25px;
+  border: none;
+  font-weight: bold;
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+
+.contact button:hover {
+  background: linear-gradient(to right, #ff00ff, #00f0ff);
+}
+
+/* Footer */
+.footer {
+  background: #0d0d0d;
+  padding: 30px 0;
+  text-align: center;
+  color: #aaa;
+}
+
+.footer .social-links a {
+  color: #fff;
+  margin: 0 10px;
+  font-size: 20px;
+  transition: color 0.3s;
+}
+
+.footer .social-links a:hover {
+  color: #00f0ff;
+}
+
+.scroll-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: linear-gradient(145deg, #00f0ff, #ff00ff);
+  color: #fff;
+  padding: 12px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 20px rgba(0, 240, 255, 0.5);
+}
+
+/* Responsive Tweaks */
+@media (max-width: 768px) {
+  .hero h2 {
+    font-size: 2.2rem;
+  }
+
+  .hero p {
+    font-size: 1.2rem;
+  }
+
+  .navmenu ul {
+    flex-direction: column;
+    background: #000;
+  }
+
+  .progress {
+    height: 20px;
+  }
+}
+
+
+.about .skills-content h5 {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 30px 0 15px 0;
+}
+
+.about .progress {
+  height: 36px;
+  display: block;
+  background: none;
+  border-radius: 0;
+  margin-top: 15px;
+}
+
+.about .progress .skill {
+  color: var(--default-color);
+  padding: 0;
+  margin: 0 0 6px 0;
+  text-transform: uppercase;
+  display: block;
+  font-weight: 600;
+  font-family: var(--heading-font);
+}
+
+.about .progress .skill .val {
+  float: right;
+  font-style: normal;
+}
+
+.about .progress-bar-wrap {
+  background: color-mix(in srgb, var(--default-color), transparent 90%);
+  height: 10px;
+}
+
+.about .progress-bar {
+  width: 1px;
+  height: 10px;
+  transition: 0.9s;
+  background-color: var(--accent-color);
+}
+
+#dani{
+    background: linear-gradient(90deg,rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+    background-clip: text;color: transparent;
+}
+.slideshow-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  background-size: cover;
+  background-position: center;
+  animation: fadeSlide 15s infinite;
+}
+
+.slide:nth-child(1) {
+  animation-delay: 0s;
+}
+.slide:nth-child(2) {
+  animation-delay: 5s;
+}
+.slide:nth-child(3) {
+  animation-delay: 10s;
+}
+
+@keyframes fadeSlide {
+  0% { opacity: 0; }
+  8% { opacity: 1; }
+  30% { opacity: 1; }
+  38% { opacity: 0; }
+  100% { opacity: 0; }
+}
+
+/* Text should stay on top of slideshow */
+#hero .container {
+  z-index: 2;
+  position: relative;
+  color: #fff;
+}
+
